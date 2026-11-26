@@ -10,7 +10,7 @@ The Workforce Intelligence Dashboard is a Power BI business intelligence project
 
 
 
-The project focused on transforming messy survey responses into meaningful workforce insights relating to salary trends, job satisfaction, industry representation, career transitions and programming language preferences.
+The project focused on transforming messy survey responses into meaningful workforce insights relating to salary trends, job satisfaction, industry representation, career switching into data (respondents who moved into data from another field), how difficult respondents found it to break into data, and programming language preferences.
 
 
 
@@ -48,7 +48,9 @@ The project was designed to answer the following business questions:
 
 \- Which industries employ the largest number of respondents?
 
-\- How difficult is it for professionals to break into the data industry?
+\- How many respondents switched careers into data from another field?
+
+\- How difficult did respondents rate breaking into data (survey scale from Very Easy to Very Difficult)?
 
 \- What factors influence career satisfaction?
 
@@ -246,10 +248,8 @@ Prioritise recruitment and workforce initiatives within Technology, Finance and 
 
 
 
-1. Workforce\_Analysis.pbix
-2. Power BI dashboard file.
-3. &#x20;Executive\_Findings.docx
-4. Business report containing findings and recommendations.
+1. Workforce Intelligence Dashboard PDF.pdf: the dashboard exported from Power BI.
+2. Executive\_Findings.docx: business report containing findings and recommendations.
 
 
 
